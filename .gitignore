@@ -35,3 +35,6 @@ logs/
 # Local environment
 .env
 .env.local
+
+# Ignore Markdown files
+*.md
